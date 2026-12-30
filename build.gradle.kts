@@ -1,7 +1,7 @@
 plugins {
   kotlin("jvm") version "2.4.10"
   id("maven-publish")
-  id("io.papermc.paperweight.userdev") version "2.0.0-beta.22"
+  id("io.papermc.paperweight.userdev") version "2.0.0-beta.24"
   id("de.eldoria.plugin-yml.paper") version "0.9.0"
 }
 
@@ -16,7 +16,7 @@ repositories {
 }
 
 dependencies {
-  paperweight.paperDevBundle("26.2.build.+")
+  paperweight.paperDevBundle("26.4.1.build.+")
   api("com.github.ajalt.colormath:colormath:3.6.0")
 }
 
@@ -38,7 +38,7 @@ paper {
   version = "1.0"
   authors = listOf("heckingheckies")
   main = "dev.smuggies.uwutils.minecraft.CutePlugin"
-  apiVersion = "26.2"
+  apiVersion = "26.4.1"
 }
 
 publishing {
